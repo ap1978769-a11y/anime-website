@@ -1,0 +1,49 @@
+body {
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+.anime {
+  border: 1px solid white;
+  margin: 10px;
+  padding: 10px;
+}img {
+  border-radius: 10px;
+}button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkred;
+}
+}input {
+  padding: 10px;
+  width: 200px;
+  margin: 20px;
+  border-radius: 10px;
+  border: none;
+}body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #1e293b;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
